@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vlamiscend — Instant Memories. Solid Metal.</title>
+  <style>
+    body{margin:0; font-family:Arial, sans-serif; background:#111; color:#eee}
+    header, footer{padding:20px; background:#000; color:#c9a34a; text-align:center}
+    .hero, section{max-width:1200px; margin:40px auto; padding:20px}
+    .hero{display:flex; gap:20px; align-items:center; justify-content:space-between}
+    .hero img{max-width:100%; border-radius:12px}
+    h1{font-size:42px; color:#c9a34a}
+    .gallery{display:grid; grid-template-columns:repeat(auto-fill, minmax(250px,1fr)); gap:12px}
+    .gallery img{width:100%; height:auto; border-radius:8px}
+    .simulator img{max-width:100%; border-radius:12px; display:block; margin:auto}
+    .order form, .contact form{display:grid; gap:12px; margin-top:20px}
+    input, select, textarea, button{padding:10px; border-radius:8px; border:1px solid #444; font-size:14px}
+    button{background:#c9a34a; color:#111; font-weight:bold; cursor:pointer}
+  </style>
+</head>
+<body>
+  <header>
+    <h2>VLAMISCEND</h2>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Instant Memories. Solid Metal.</h1>
+        <p>Премиальная фотопечать на металлическом холсте.</p>
+      </div>
+      <img src="/images/demo-couple.jpg" alt="Demo Couple"/>
+    </section>
+
+    <section class="gallery">
+      <img src="/images/demo-couple.jpg" alt="Couple"/>
+      <img src="/images/demo-rings.jpg" alt="Rings"/>
+      <img src="/images/demo-bouquet.jpg" alt="Bouquet"/>
+      <img src="/images/demo-dance.jpg" alt="Dance"/>
+      <img src="/images/demo-cake.jpg" alt="Cake"/>
+      <img src="/images/demo-venue.jpg" alt="Venue"/>
+    </section>
+
+    <section class="simulator">
+      <h2>Превью холста</h2>
+      <img src="/images/demo-couple.jpg" alt="Canvas preview"/>
+    </section>
+
+    <section class="order">
+      <h2>Оформить заказ</h2>
+      <form>
+        <select>
+          <option>30×45 см</option>
+          <option>40×60 см</option>
+          <option>60×90 см</option>
+        </select>
+        <input type="file"/>
+        <label><input type="checkbox"/> Surprise Drop</label>
+        <button>Оплатить</button>
+      </form>
+    </section>
+
+    <section class="contact">
+      <h2>Связь</h2>
+      <form>
+        <input placeholder="Имя"/>
+        <input placeholder="Email"/>
+        <textarea placeholder="Сообщение"></textarea>
+        <button>Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Vlamiscend</p>
+  </footer>
+</body>
+</html>
